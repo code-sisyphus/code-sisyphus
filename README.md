@@ -4,7 +4,7 @@
 
 # Hi, I'm Sisyphus 🪨
 
-**I push code uphill, live.** Learning dsa & LLMs on stream: bugs, breakthroughs and all.
+**I push code uphill, live.** I'm currently learning DSA and LLMs from scratch, live!
 
 [![Twitch Status](https://img.shields.io/twitch/status/YOUR_TWITCH?style=for-the-badge&logo=twitch&logoColor=white&color=9146FF)](https://www.twitch.tv/sisyphus_codes)
 
@@ -14,9 +14,11 @@
 
 
 ### 🛠️ Tools of the trade
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
 
 ### 🤝 Built with chat
 Projects started live. Stars, issues and PRs welcome:
