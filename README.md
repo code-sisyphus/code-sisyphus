@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="code-sisyphus/Wings Over the Snowy Peaks.png" alt="code-sisyphus: pushing code uphill, live" width="100%">
-
 # Hi, I'm Sisyphus 🪨
 
 **I push code uphill, live.** I'm currently learning DSA and LLMs from scratch, live!
@@ -20,11 +18,13 @@
 ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
 
-### 🤝 Built with chat
-Projects started live. Stars, issues and PRs welcome:
-- [DSA]([https://github.com/code-sisyphus/repo-one](https://github.com/code-sisyphus/leetcode)): grinding leetcode for bigtech interviews.
-- [miniGPT]([https://github.com/code-sisyphus/repo-two](https://github.com/code-sisyphus/miniGPT)): an llm from scratch!
+### 🪨 Boulders in progress
+- **[miniGPT](https://github.com/code-sisyphus/miniGPT)**: a small language model built from scratch
+- **[DSA-from-scratch](https://github.com/code-sisyphus/DSA-from-scratch)**: notes and exercises on data structures and algorithms
+- **[leetcode](https://github.com/code-sisyphus/leetcode)**: every problem solved live on stream
+
+Stars, issues and PRs welcome. Chat helps push.
 
 ---
 
-<div align="center"><i>Hi!</i></div>
+<div align="center"><i>"One must imagine Sisyphus happy." - Albert Camus</i></div>
