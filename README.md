@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Wings Over the Snowy Peaks.png" alt="code-sisyphus: pushing code uphill, live" width="100%">
+<img src="code-sisyphus/Wings Over the Snowy Peaks.png" alt="code-sisyphus: pushing code uphill, live" width="100%">
 
 # Hi, I'm Sisyphus 🪨
 
